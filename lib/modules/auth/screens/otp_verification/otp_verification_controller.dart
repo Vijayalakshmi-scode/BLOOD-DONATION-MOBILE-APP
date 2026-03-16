@@ -90,7 +90,8 @@ class OtpVerificationController extends GetxController {
         arguments: {'phone': _phone, 'module': 'food'},
       );
     } else {
-      Get.to(AppRoutes.bloodHome);
+      Get.to( () => const BloodRegisterView(),
+        binding: BloodRegisterBinding(),);
       // Get.to(
       //   () => const BloodRegisterView(),
       //   binding: BloodRegisterBinding(),

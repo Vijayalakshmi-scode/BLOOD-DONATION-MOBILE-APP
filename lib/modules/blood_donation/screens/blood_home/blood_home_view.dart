@@ -56,7 +56,7 @@ class _HomeTab extends StatelessWidget {
               _IconBtn(icon: Icons.menu_rounded, onTap: c.openDrawer),
               const Spacer(),
               const Text(
-                'LifeCare',
+                'UyirSevai',
                 style: TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.bold,
