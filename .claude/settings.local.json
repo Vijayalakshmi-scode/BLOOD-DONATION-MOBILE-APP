@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(BASE=\"C:/Users/scode desktop 2/StudioProjects/BLOOD_DONATION_APP/lib/modules/auth\"\n\nmkdir -p \"$BASE/screens/module_selection\"\ntouch \"$BASE/screens/module_selection/module_selection_binding.dart\"\ntouch \"$BASE/screens/module_selection/module_selection_controller.dart\"\ntouch \"$BASE/screens/module_selection/module_selection_view.dart\"\n\nrm -rf \"$BASE/screens/onboarding\"\n\necho \"DONE\")",
+      "Bash(cd \"C:/Users/scode desktop 2/StudioProjects/BLOOD_DONATION_APP\" && flutter pub get 2>&1)",
+      "Bash(cd \"C:\\\\Users\\\\scode desktop 2\\\\StudioProjects\\\\BLOOD_DONATION_APP\" && flutter analyze lib/modules/blood_donation/screens/blood_home/ lib/modules/food_donation/screens/food_home/ --no-fatal-infos 2>&1 | grep -E \"^  error|^  warning\" | head -20)"
+    ]
+  }
+}
